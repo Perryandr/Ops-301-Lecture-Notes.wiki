@@ -27,12 +27,12 @@ TCP is more reliable but has more overhead, UDP is faster and just less reliable
 
 
 List and describe the ports used for the following:
-Telnet - port 23. Telnet uses TCP to establish remove access and control over devices on a network. Data is sent in plain text and is not secure.
-SSH - TCP 22 used to securely remote into other VM's. 
-DNS - port 53. it is UDP and TCP traffic port. DNS is used to attach names to ip addresses when searching on the internet. 
-SMTP - port 25. Used to send and receive email on the internet. Operates on the TCP. 
-HTTP - port 80. Used to establish a connection between client and server, transferring data over the internet. It is not secure
-HTTPS - port 443. It is used for securely transmitting data over the internet. Port 8443 is also used for HTTPS and acts as a back up if 443 is unavailable. Port 9443 acts as a HTTPS as well, but is mainly used for administrative purposes, such as managing a web server.
-RDP - port 3389. Is used to connect to a different device and access its desktop. Developed by MS and is not encrypted by default. Information can be intercepted and read. 
-Ping - Does not use a port as it operates on the network layer. It does use a type and code field within packet header to identify the type of message that is being sent. Ping can work on any port that allows ICMP traffic. Some firewalls have this disabled by default and it must be activated. 
+- Telnet - port 23. Telnet uses TCP to establish remove access and control over devices on a network. Data is sent in plain text and is not secure.
+- SSH - TCP 22 used to securely remote into other VM's. 
+- DNS - port 53. it is UDP and TCP traffic port. DNS is used to attach names to ip addresses when searching on the internet. 
+- SMTP - port 25. Used to send and receive email on the internet. Operates on the TCP. 
+- HTTP - port 80. Used to establish a connection between client and server, transferring data over the internet. It is not secure
+- HTTPS - port 443. It is used for securely transmitting data over the internet. Port 8443 is also used for HTTPS and acts as a back up if 443 is unavailable. Port 9443 acts as a HTTPS as well, but is mainly used for administrative purposes, such as managing a web server.
+- RDP - port 3389. Is used to connect to a different device and access its desktop. Developed by MS and is not encrypted by default. Information can be intercepted and read. 
+- Ping - Does not use a port as it operates on the network layer. It does use a type and code field within packet header to identify the type of message that is being sent. Ping can work on any port that allows ICMP traffic. Some firewalls have this disabled by default and it must be activated. 
  
