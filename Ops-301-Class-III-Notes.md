@@ -12,15 +12,19 @@ This in a nutshell is CIDR notation.
 
 ### Class questions
 
-    1- What is CIDR notation? a CIDR block?
-CIRD is a way to represent the CIRD block. CIRD is a range of available addresses to a network.
-    2- How many octets are found in an IPv4 address?
-4 divided by a (.) between them.
-    3- Setting binary aside and using the decimal system, what is the range of numbers found in an octet?
-0-255
-    4- What does the final digit after the “/” represent in an IPv4 address? 
-How many bits make up the mask.
-    5- How many IP addresses are in the CIDR block 10.0.0.0/24? 
+ 1- What is CIDR notation? a CIDR block?
+ CIRD is a way to represent the CIRD block. CIRD is a range of available addresses to a network. 
+
+ 2- How many octets are found in an IPv4 address?
+ 4 divided by a (.) between them. 
+
+ 3- Setting binary aside and using the decimal system, what is the range of numbers found in an octet?
+ 0-255
+
+ 4- What does the final digit after the “/” represent in an IPv4 address? 
+ How many bits make up the mask.
+
+ 5- How many IP addresses are in the CIDR block 10.0.0.0/24? 
 256 available addresses.
 
 
@@ -54,9 +58,12 @@ Everyone running internal systems need it. The bigger and more complicated the a
 
     1- In your own words, describe network segmentation.
 Network segmentation is a way to breakup the network into compartments. This allows performance to increase, troubleshooting can be done quicker as isolating a problem can be faster, and prevents small breaches and harm from running out of control. 
+
     2- Network segmentation isn’t important as long as the network is using a well configured firewall. Do you agree? Why or why not?
 I disagree. Once a firewall is breached, the attacker has free range if the network isn't broken up into groups. Firewalls may have strict rules, but they can be outdated and don't guard from social engineering attacks that take place via email, phone, text, or just social chitchat in the world.
+
     3- What is a screened subnet?
 It refers to a network architecture where a single firewall is used with three network interfaces. 
+
     4- Cameras, ID card scanners, locked doors and biometrics are just a few examples of what type of security?
 Traditional physical security.
