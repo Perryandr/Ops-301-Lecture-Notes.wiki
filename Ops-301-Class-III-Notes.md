@@ -55,15 +55,15 @@ Dividing systems and services can help reduce the damage done if someone penetra
 Everyone running internal systems need it. The bigger and more complicated the architecture, the more important the need for network segmentation. 
 
 
-
-    1- In your own words, describe network segmentation.
+### Class questions
+1- In your own words, describe network segmentation.
 Network segmentation is a way to breakup the network into compartments. This allows performance to increase, troubleshooting can be done quicker as isolating a problem can be faster, and prevents small breaches and harm from running out of control. 
 
-    2- Network segmentation isn’t important as long as the network is using a well configured firewall. Do you agree? Why or why not?
+2- Network segmentation isn’t important as long as the network is using a well configured firewall. Do you agree? Why or why not?
 I disagree. Once a firewall is breached, the attacker has free range if the network isn't broken up into groups. Firewalls may have strict rules, but they can be outdated and don't guard from social engineering attacks that take place via email, phone, text, or just social chitchat in the world.
 
-    3- What is a screened subnet?
+3- What is a screened subnet?
 It refers to a network architecture where a single firewall is used with three network interfaces. 
 
-    4- Cameras, ID card scanners, locked doors and biometrics are just a few examples of what type of security?
+4- Cameras, ID card scanners, locked doors and biometrics are just a few examples of what type of security?
 Traditional physical security.
