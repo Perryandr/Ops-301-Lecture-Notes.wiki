@@ -1,6 +1,6 @@
 # Routing and all its Glory
 ### What is routing?
-
+Routing is the process of path selection in any network. It establishes basic inter-network communications, implements an addressing structure that uniquely identifies each device. 
 
 
 ### VirtualBox Network Modes
@@ -12,7 +12,7 @@
 - Host-only Adapter: This adapter is used for communicating between a host and guests. A VM can communicate with other VMs connected to the host-only network and with the host machine. 
 - Generic Driver: This allows you to share the generic network interface. A user can select the appropriate driver to be distributed. 
 
-Each VM has the ability to add 4 network adapters for network and internet connection via the GUI. 
+Each VM has the ability to add 4 network adapters for network and internet connection via the GUI. Most can have a total of 8 network adapters.  
 
 
 
